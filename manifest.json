@@ -1,0 +1,17 @@
+{
+  "short_name": "StoryReel",
+  "name": "StoryReel Filmbewertung",
+  "icons": [
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "./index.html",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "display": "standalone",
+  "orientation": "portrait"
+}
